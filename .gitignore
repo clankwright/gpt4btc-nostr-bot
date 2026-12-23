@@ -4,3 +4,5 @@ __pycache__/
 *_inactive*
 nostr_scrape_dump.txt
 limit_list.txt
+README.md
+geckodriver.log
